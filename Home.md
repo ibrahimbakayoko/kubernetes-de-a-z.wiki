@@ -20,8 +20,7 @@ Vous allez explorer les nœuds, comprendre le rôle du master, observer les comp
 3. [Étape 1 – Explorer le cluster](3.-Étape-1-–-Explorer-le-cluster)  
    - Commande `kubectl get nodes`  
    - Explication des colonnes  
-   - Différence master / worker  
-   - 📸 Capture d’écran recommandée  
+   - Différence master / worker   
 
 4. [Étape 2 – Composants système](4.-Étape-2-–-Composants-système)  
    - Liste des pods dans `kube-system`  

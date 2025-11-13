@@ -34,22 +34,12 @@ Vous allez explorer les nœuds, comprendre le rôle du master, observer les comp
    - Utilisation du contexte  
    - 📌 Tips : éviter `-n` à chaque commande  
 
-6. [Étape 4 – Déploiement d’un pod](6.-Étape-4-–-Déploiement-d’un-pod)  
-   - Commande `kubectl run nginx-test`  
-   - Analyse du placement  
-   - Accès au pod avec `kubectl exec`  
-   - 📸 Capture d’écran du pod en Running  
-
-7. [Étape 5 – Nettoyage](7.-Étape-5-–-Nettoyage)  
-   - Suppression du pod  
-   - Bonnes pratiques  
-
-8. [Résumé & Quiz](8.-Résumé-&-Quiz)  
+6. [Résumé & Quiz](8.-Résumé-&-Quiz)  
    - Ce que vous avez appris  
    - Mini quiz (3 questions)  
    - Lien vers Lab2  
 
-9. [Schéma visuel](9.-Schéma-visuel)  
+7. [Schéma visuel](9.-Schéma-visuel)  
    - Image du cluster (déjà générée)  
    - Explication du flux `kubectl → kubeconfig → API Server → scheduler → nodes`
 

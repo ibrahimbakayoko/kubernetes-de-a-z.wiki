@@ -1,14 +1,14 @@
 # Scaling horizontal
 
-L’un des grands avantages de Kubernetes est sa capacité à adapter dynamiquement le nombre de Pods en fonction de la charge. Cette étape vous montre comment effectuer un **scaling horizontal** sur un Deployment, c’est-à-dire augmenter ou réduire le nombre de réplicas.
+L’un des grands avantages de Kubernetes est sa capacité à adapter dynamiquement le nombre de Pods en fonction de la charge. Ce mécanisme s’appelle le **scaling horizontal** : il consiste à augmenter ou réduire le nombre de réplicas d’un Deployment.
+
+Dans cette étape, vous allez modifier le nombre de Pods Nginx pour simuler une montée en charge.
 
 ---
 
 ## 🔧 Modification du nombre de réplicas
 
-Vous avez déployé un serveur Nginx avec 2 réplicas. Imaginons que vous souhaitiez en avoir 4 pour absorber plus de trafic.
-
-Utilisez la commande suivante :
+Par défaut, votre Deployment Nginx a été créé avec **2 réplicas**. Pour augmenter la capacité, vous pouvez passer à **4 réplicas** avec la commande suivante :
 
 ```bash
 kubectl scale deployment nginx-deployment --replicas=4
@@ -18,31 +18,35 @@ Sortie attendue :
 ```Code
 deployment.apps/nginx-deployment scaled
 ```
-🔍 Observation du scaling en temps réel
-Vérifiez que Kubernetes a bien lancé les nouveaux Pods :
 
-```bash
-kubectl get pods
-```
-Vous devriez voir 4 Pods avec le label app=nginx, tous dans le statut Running.
-
-Exemple :
-
-```Code
-NAME                                READY   STATUS    RESTARTS   AGE
-nginx-deployment-xxxxx-abcde        1/1     Running   0          10s
-nginx-deployment-xxxxx-fghij        1/1     Running   0          10s
-nginx-deployment-xxxxx-klmno        1/1     Running   0          2m
-nginx-deployment-xxxxx-pqrst        1/1     Running   0          2m
-```
-💡 Astuce : vous pouvez aussi observer le nombre de réplicas via :
+## Observation du scaling en temps réel
+Pour vérifier que le scaling a bien été pris en compte, utilisez :
 
 ```bash
 kubectl get deployment nginx-deployment
 ```
-Et voir les détails avec :
+Vous devriez voir :
+
+```Code
+NAME               READY   UP-TO-DATE   AVAILABLE   AGE
+nginx-deployment   4/4     4            4           5m
+```
+Puis listez les Pods :
 
 ```bash
-kubectl describe deployment nginx-deployment
+kubectl get pods -l app=nginx
 ```
-👉 Passez maintenant à l’Étape 4 – Rolling Update pour apprendre à mettre à jour votre application sans interruption.
+Exemple de sortie :
+
+```Code
+NAME                                READY   STATUS    RESTARTS   AGE
+nginx-deployment-xxxxx-abcde        1/1     Running   0          1m
+nginx-deployment-xxxxx-fghij        1/1     Running   0          1m
+nginx-deployment-xxxxx-klmno        1/1     Running   0          5m
+nginx-deployment-xxxxx-pqrst        1/1     Running   0          5m
+```
+💡 Astuce : vous pouvez aussi observer l’évolution en direct avec :
+
+```bash
+watch kubectl get pods -l app=nginx
+```

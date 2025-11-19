@@ -1,4 +1,4 @@
-# 🧪 Introduction
+# Introduction
 
 Bienvenue dans le deuxième lab de la série Kubernetes. Après avoir exploré l’architecture d’un cluster dans le Lab1, vous allez maintenant plonger dans les éléments fondamentaux du déploiement d’applications : les **Pods** et les **Deployments**.
 

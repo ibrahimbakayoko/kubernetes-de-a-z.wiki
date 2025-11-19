@@ -32,7 +32,7 @@ Vous allez manipuler vos premiers fichiers YAML, créer un Deployment Nginx, obs
   - Vérification des ReplicaSets et Pods associés  
   - Commandes utiles : `kubectl get deployments`, `kubectl get rs`, `kubectl describe`
 
-- [Étape 3 – Scaling horizontal](Lab2---Étape-3---Scaling-horizontal)  
+- [Étape 3 – Scaling horizontal](Lab2--‐-Étape-3-‐--Scaling-horizontal)  
   - Modification du nombre de réplicas  
   - Commande `kubectl scale deployment nginx-deployment --replicas=4`  
   - Observation du scaling en temps réel

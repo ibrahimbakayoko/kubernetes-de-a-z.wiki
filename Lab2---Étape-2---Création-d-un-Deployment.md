@@ -72,7 +72,7 @@ Et pour voir le ReplicaSet généré :
 NAME                          DESIRED   CURRENT   READY   AGE
 nginx-deployment-xxxxx        2         2         2       30s
 ```
-🧰 Commandes utiles
+## Commandes utiles
 Voir les détails du Deployment :
 
 ```bash

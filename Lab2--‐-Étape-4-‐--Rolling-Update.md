@@ -43,4 +43,4 @@ Et vérifier que le rollback a bien été effectué :
 ```bash
 kubectl rollout history deployment/nginx-deployment
 ```
-👉 Passez maintenant à l’Étape 5 – Nettoyage pour supprimer proprement les ressources créées pendant ce lab.
+👉 Passez maintenant à l’[Étape 5 – Nettoyage](Lab2--‐-Étape-5-‐--Nettoyage) pour supprimer proprement les ressources créées pendant ce lab.

@@ -46,4 +46,4 @@ Nginx est léger, rapide et idéal pour illustrer les mécanismes de Kubernetes 
 
 ---
 
-👉 Passez maintenant à l’[Étape 0 – Pré-requis](#étape-0--pré-requis) pour préparer votre environnement.
+👉 Passez maintenant à l’[Étape 0 – Pré-requis](#Lab2---Étape-0---Pré-requis) pour préparer votre environnement.

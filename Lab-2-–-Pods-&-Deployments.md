@@ -26,7 +26,7 @@ Vous allez manipuler vos premiers fichiers YAML, créer un Deployment Nginx, obs
   - Vérification avec `kubectl get pods`  
   - Observation du statut et des logs
 
-- [Étape 2 – Création d’un Deployment](Lab2---Étape-2---Création-d-un-Deployment)  
+- [Étape 2 – Création d’un Deployment](Lab2--‐--Étape-2--‐-Création-d-un-Deployment)  
   - Création d’un fichier `deployment.yaml`  
   - Déploiement avec `kubectl apply -f deployment.yaml`  
   - Vérification des ReplicaSets et Pods associés  

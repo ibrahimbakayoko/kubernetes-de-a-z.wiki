@@ -1,4 +1,4 @@
-# 🧪 Lab2 – Pods & Deployments
+# Pods & Deployments
 
 Bienvenue dans le deuxième lab de la série Kubernetes. Ce lab vous plonge au cœur du fonctionnement de Kubernetes en vous faisant découvrir les **Pods**, unités minimales d’exécution, et les **Deployments**, qui assurent la montée en charge, les mises à jour continues et l’auto-réparation des applications.
 
@@ -8,7 +8,7 @@ Vous allez manipuler vos premiers fichiers YAML, créer un Deployment Nginx, obs
 
 ---
 
-## 📚 Sommaire du Lab
+##  Sommaire du Lab
 
 - [Introduction](Lab2---Introduction)  
   - Objectifs du lab  

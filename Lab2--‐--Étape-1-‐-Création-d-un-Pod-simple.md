@@ -24,7 +24,7 @@ spec:
       ports:
         - containerPort: 80
 ```
-> Remarque : Vous pouvez remplacer nginx:1.25 par l’image de votre propre application si vous l’avez construite et poussée sur un registre  > Docker (Docker Hub, GitHub Container Registry, etc.). Par exemple :
+> Remarque : Vous pouvez remplacer nginx:1.25 par l’image de votre propre application si vous l’avez construite et poussée sur un registre Docker (Docker Hub, GitHub Container Registry, etc.). Par exemple :
 
 ```yaml
 image: mon-registre/mon-app:latest

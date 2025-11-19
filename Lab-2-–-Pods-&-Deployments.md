@@ -71,3 +71,9 @@ Vous allez manipuler vos premiers fichiers YAML, créer un Deployment Nginx, obs
 
 Un diagramme illustrant le flux :
 
+
+---
+
+👉 Passez maintenant à l’[Introduction](Lab2---Introduction) pour commencer le lab.
+
+

@@ -51,4 +51,4 @@ nginx-deployment-xxxxx-pqrst        1/1     Running   0          5m
 watch kubectl get pods -l app=nginx
 ```
 
-👉 Passez maintenant à l’Étape 4 – Rolling Update pour apprendre à mettre à jour votre application sans interruption.
+👉 Passez maintenant à l’[Étape 4 – Rolling Update](Lab2--‐-Étape-4-‐--Rolling-Update) pour apprendre à mettre à jour votre application sans interruption.

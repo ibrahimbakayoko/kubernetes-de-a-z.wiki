@@ -10,40 +10,40 @@ Vous allez manipuler vos premiers fichiers YAML, créer un Deployment Nginx, obs
 
 ## 📚 Sommaire du Lab
 
-- Introduction  
+- [Introduction](Lab2---Introduction)  
   - Objectifs du lab  
   - Pourquoi Pods & Deployments ?  
   - Présentation du cas d’usage : déploiement d’un serveur Nginx
 
-- Étape 0 – Pré-requis  
+- [Étape 0 – Pré-requis](Lab2---Étape-0---Pré-requis)  
   - Installation de kubectl, k3d, Minikube ou k3s  
   - (Optionnel) Installation de Helm  
   - Vérification du cluster
 
-- Étape 1 – Création d’un Pod simple  
+- [Étape 1 – Création d’un Pod simple](Lab2---Étape-1---Création-d-un-Pod-simple)  
   - Écriture d’un manifest YAML pour un Pod Nginx  
   - Commande `kubectl apply -f pod.yaml`  
   - Vérification avec `kubectl get pods`  
   - Observation du statut et des logs
 
-- Étape 2 – Création d’un Deployment  
+- [Étape 2 – Création d’un Deployment](Lab2---Étape-2---Création-d-un-Deployment)  
   - Création d’un fichier `deployment.yaml`  
   - Déploiement avec `kubectl apply -f deployment.yaml`  
   - Vérification des ReplicaSets et Pods associés  
   - Commandes utiles : `kubectl get deployments`, `kubectl get rs`, `kubectl describe`
 
-- Étape 3 – Scaling horizontal  
+- [Étape 3 – Scaling horizontal](Lab2---Étape-3---Scaling-horizontal)  
   - Modification du nombre de réplicas  
   - Commande `kubectl scale deployment nginx-deployment --replicas=4`  
   - Observation du scaling en temps réel
 
-- Étape 4 – Rolling Update  
+- [Étape 4 – Rolling Update](Lab2---Étape-4---Rolling-Update)  
   - Mise à jour de l’image Nginx dans le Deployment  
   - Commande `kubectl set image deployment/nginx-deployment nginx=nginx:1.25`  
   - Suivi de la mise à jour avec `kubectl rollout status`  
   - Retour arrière avec `kubectl rollout undo`
 
-- Étape 5 – Nettoyage  
+- [Étape 5 – Nettoyage](Lab2---Étape-5---Nettoyage)  
   - Suppression des ressources créées  
   - Commandes : `kubectl delete pod`, `kubectl delete deployment`
 

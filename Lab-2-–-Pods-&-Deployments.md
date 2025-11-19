@@ -43,7 +43,7 @@ Vous allez manipuler vos premiers fichiers YAML, créer un Deployment Nginx, obs
   - Suivi de la mise à jour avec `kubectl rollout status`  
   - Retour arrière avec `kubectl rollout undo`
 
-- [Étape 5 – Nettoyage](Lab2---Étape-5---Nettoyage)  
+- [Étape 5 – Nettoyage](Lab2--‐-Étape-5-‐--Nettoyage)  
   - Suppression des ressources créées  
   - Commandes : `kubectl delete pod`, `kubectl delete deployment`
 

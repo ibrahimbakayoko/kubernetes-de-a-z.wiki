@@ -20,7 +20,7 @@ Vous allez manipuler vos premiers fichiers YAML, créer un Deployment Nginx, obs
   - (Optionnel) Installation de Helm  
   - Vérification du cluster
 
-- [Étape 1 – Création d’un Pod simple](Lab2---Étape-1---Création-d-un-Pod-simple)  
+- [Étape 1 – Création d’un Pod simple](Lab2--‐--Étape-1-‐-Création-d-un-Pod-simple)  
   - Écriture d’un manifest YAML pour un Pod Nginx  
   - Commande `kubectl apply -f pod.yaml`  
   - Vérification avec `kubectl get pods`  

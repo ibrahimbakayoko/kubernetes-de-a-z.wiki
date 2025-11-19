@@ -50,4 +50,4 @@ Et pour voir les pods système :
 ```bash
 kubectl get pods -n kube-system
 ```
-👉 Une fois ces vérifications faites, vous pouvez passer à l’Étape 1 – Création d’un Pod simple.
+👉 Une fois ces vérifications faites, vous pouvez passer à l’[Étape 1 – Création d’un Pod simple](Lab2--‐--Étape-1-‐-Création-d-un-Pod-simple).

@@ -64,7 +64,16 @@ Exemple de sortie :
 
 ```Code
 NAME               READY   UP-TO-DATE   AVAILABLE   AGE
-nginx-deployment   2/2     2            2           30s
+nginx-deployment   2/2     2            2           59s
+------------------------------
+NAME                          DESIRED   CURRENT   READY   AGE
+nginx-deployment-85c99d5d69   2         2         2       60s
+------------------------------
+NAME                                READY   STATUS    RESTARTS   AGE
+nginx-deployment-85c99d5d69-rdhxv   1/1     Running   0          60s
+nginx-deployment-85c99d5d69-zns6n   1/1     Running   0          60s
+nginx-pod                           1/1     Running   0          92m
+bakayokobrahima@MacBook-Pro-de-BAKAYOKO kubernetes-de-a-z % 
 ```
 Et pour voir le ReplicaSet généré :
 

@@ -6,7 +6,7 @@ Dans cette étape, vous allez modifier le nombre de Pods Nginx pour simuler une 
 
 ---
 
-## 🔧 Modification du nombre de réplicas
+## Modification du nombre de réplicas
 
 Par défaut, votre Deployment Nginx a été créé avec **2 réplicas**. Pour augmenter la capacité, vous pouvez passer à **4 réplicas** avec la commande suivante :
 

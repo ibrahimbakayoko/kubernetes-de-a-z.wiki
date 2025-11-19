@@ -37,7 +37,7 @@ Vous allez manipuler vos premiers fichiers YAML, créer un Deployment Nginx, obs
   - Commande `kubectl scale deployment nginx-deployment --replicas=4`  
   - Observation du scaling en temps réel
 
-- [Étape 4 – Rolling Update](Lab2---Étape-4---Rolling-Update)  
+- [Étape 4 – Rolling Update](Lab2--‐-Étape-4-‐--Rolling-Update)  
   - Mise à jour de l’image Nginx dans le Deployment  
   - Commande `kubectl set image deployment/nginx-deployment nginx=nginx:1.25`  
   - Suivi de la mise à jour avec `kubectl rollout status`  

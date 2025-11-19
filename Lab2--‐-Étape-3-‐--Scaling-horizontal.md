@@ -1,4 +1,4 @@
-# 🧪 Étape 3 – Scaling horizontal
+# Scaling horizontal
 
 L’un des grands avantages de Kubernetes est sa capacité à adapter dynamiquement le nombre de Pods en fonction de la charge. Cette étape vous montre comment effectuer un **scaling horizontal** sur un Deployment, c’est-à-dire augmenter ou réduire le nombre de réplicas.
 

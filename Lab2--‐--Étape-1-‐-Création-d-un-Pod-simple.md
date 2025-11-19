@@ -41,6 +41,7 @@ kubectl apply -f pod.yaml
 Vous devriez voir une sortie du type :
 
 ```Code
+bakayokobrahima@MacBook-Pro-de-BAKAYOKO kubernetes-de-a-z % kubectl apply -f pod.yaml 
 pod/nginx-pod created
 ```
 🔍 Vérification du Pod
@@ -53,7 +54,9 @@ Exemple de sortie :
 
 ```Code
 NAME         READY   STATUS    RESTARTS   AGE
-nginx-pod    1/1     Running   0          10s
+bakayokobrahima@MacBook-Pro-de-BAKAYOKO kubernetes-de-a-z % kubectl get pods
+NAME                   READY   STATUS    RESTARTS   AGE
+nginx-pod              1/1     Running   0          3m39s
 ```
 > Si le statut est ContainerCreating ou ImagePullBackOff, utilisez kubectl describe pod nginx-pod pour diagnostiquer.
 

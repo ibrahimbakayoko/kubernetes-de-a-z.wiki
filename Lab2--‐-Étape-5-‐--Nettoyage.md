@@ -13,13 +13,13 @@ Vous pouvez supprimer les Pods et Deployments que vous avez créés avec les com
 ```bash
 kubectl delete pod nginx-pod
 ```
-💡 Cette commande est utile si vous avez conservé le Pod créé manuellement au début du lab.
+> Cette commande est utile si vous avez conservé le Pod créé manuellement au début du lab.
 
 ## Supprimer le Deployment et ses Pods associés :
 ```bash
 kubectl delete deployment nginx-deployment
 ```
-💡 En supprimant le Deployment, Kubernetes supprimera automatiquement les ReplicaSets et les Pods gérés par celui-ci.
+> En supprimant le Deployment, Kubernetes supprimera automatiquement les ReplicaSets et les Pods gérés par celui-ci.
 
 ## Vérification
 Pour confirmer que les ressources ont bien été supprimées :

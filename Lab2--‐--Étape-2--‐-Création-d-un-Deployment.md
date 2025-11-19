@@ -94,4 +94,4 @@ kubectl describe rs <nom-du-replicaset>
 ```
 💡 Astuce : utilisez kubectl get rs pour récupérer le nom exact du ReplicaSet.
 
-👉 Passez maintenant à l’Étape 3 – Scaling horizontal pour apprendre à adapter dynamiquement le nombre de Pods.
+👉 Passez maintenant à l’[Étape 3 – Scaling horizontal](Lab2--‐-Étape-3-‐--Scaling-horizontal) pour apprendre à adapter dynamiquement le nombre de Pods.

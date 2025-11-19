@@ -71,4 +71,4 @@ Pour afficher les logs du conteneur Nginx :
 ```bash
 kubectl logs nginx-pod
 ```
-👉 Passez maintenant à l’Étape 2 – Création d’un Deployment pour industrialiser le déploiement de votre application.
+👉 Passez maintenant à l’[Étape 2 – Création d’un Deployment](Lab2---Étape-2---Création-d-un-Deployment) pour industrialiser le déploiement de votre application.

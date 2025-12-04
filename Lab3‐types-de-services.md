@@ -19,13 +19,10 @@ webapp-clusterip   ClusterIP   10.43.114.103   <none>        80/TCP    23s
 👉 Vous verrez une ClusterIP attribuée (10.43.114.103). Accessible uniquement depuis un autre Pod du cluster.
 
 ## 2. NodePort
-Usage : exposition de l’application sur un port du nœud.
-
-Caractéristiques :
-
-Attribue un port compris entre 30000-32767.
-
-Permet d’accéder à l’application depuis l’extérieur via NodeIP:NodePort.
+- **Usage** : exposition de l’application sur un port du nœud.  
+- **Caractéristiques** :
+  - Attribue un port compris entre 30000-32767.
+  - Permet d’accéder à l’application depuis l’extérieur via NodeIP:NodePort.
 
 ## Démonstration
 ```bash
@@ -45,13 +42,10 @@ curl http://<NodeIP>:30220
 >    soit d’un cloud provider (AWS, GCP, Azure, etc.) qui provisionne automatiquement un load balancer,
 >    soit d’un load balancer local configuré (par exemple avec MetalLB dans un cluster Kubernetes installé sur vos machines).
 
-Usage : exposition via un load balancer externe (souvent fourni par le cloud provider).
-
-Caractéristiques :
-
-Crée automatiquement un load balancer.
-
-Idéal pour les applications accessibles publiquement.
+- **Usage** : exposition via un load balancer externe (souvent fourni par le cloud provider).  
+- **Caractéristiques** :
+  - Crée automatiquement un load balancer.
+  - Idéal pour les applications accessibles publiquement.
 
 ## Démonstration
 ```bash
@@ -62,12 +56,8 @@ kubectl get svc webapp-lb
 
 
 🧠 À retenir
-ClusterIP : communication interne au cluster.
-
-NodePort : exposition sur un port du nœud.
-
-LoadBalancer : exposition via un load balancer externe.
-
-ExternalName : redirection vers un service externe via DNS.
+- **ClusterIP** : communication interne au cluster.
+- **NodePort** : exposition sur un port du nœud.
+- **LoadBalancer** : exposition via un load balancer externe.
 
 👉 Maintenant que nous avons vu les différents types de Services, passons à l’Étape 3 – Création d’un Service pour apprendre à écrire un manifest YAML et associer un Service à des Pods via les labels.

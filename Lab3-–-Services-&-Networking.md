@@ -4,7 +4,7 @@ Dans ce troisième lab, nous allons explorer comment **exposer une application d
 
 ## 📑 Sommaire du Lab3
 
-1. [Introduction aux Services](#introduction-aux-services)
+1. [Introduction aux Services](introduction-aux-services)
    - Pourquoi les Services sont nécessaires
    - Différence entre IP de Pod et IP stable
 

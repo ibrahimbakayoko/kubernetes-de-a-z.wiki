@@ -1,32 +1,34 @@
+# 🧪 Lab3 – Services & Networking
+
 Dans ce troisième lab, nous allons explorer comment **exposer une application dans Kubernetes** et comprendre les mécanismes réseau qui permettent aux Pods de communiquer entre eux et avec l’extérieur.
 
 ---
 
 ## 📑 Sommaire du Lab3
 
-1. **Introduction aux Services**
+1. [Introduction aux Services](#introduction-aux-services)
    - Pourquoi les Services sont nécessaires
    - Différence entre IP de Pod et IP stable
 
-2. **Types de Services**
+2. [Types de Services](#types-de-services)
    - `ClusterIP` : communication interne au cluster
    - `NodePort` : exposition sur un port du nœud
    - `LoadBalancer` : intégration avec un load balancer externe
    - (optionnel) `ExternalName`
 
-3. **Création d’un Service**
+3. [Création d’un Service](#création-dun-service)
    - Manifest YAML pour un Service
    - Association avec les Pods via les labels
 
-4. **Rôle de kube-proxy**
+4. [Rôle de kube-proxy](#rôle-de-kube-proxy)
    - Fonctionnement
    - Gestion du routage et du trafic
 
-5. **Exposition d’une application**
+5. [Exposition d’une application](#exposition-dune-application)
    - Exemple pratique avec Nginx
    - Test de l’accès interne et externe
 
-6. **Nettoyage**
+6. [Nettoyage](#nettoyage)
    - Suppression des Services et Pods créés
 
 ---

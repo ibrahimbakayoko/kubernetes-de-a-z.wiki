@@ -20,9 +20,9 @@ il assure la **gestion du routage et du trafic réseau** entre les Services et l
 ## 🔀 Gestion du routage et du trafic
 
 - Lorsqu’un client envoie une requête à un Service (ex. `webapp-service`), kube-proxy :
-  1. **Intercepte la requête** grâce aux règles réseau.  
-  2. **Sélectionne un Pod cible** parmi ceux associés au Service (load balancing).  
-  3. **Redirige le trafic** vers l’IP du Pod choisi.  
+  - **Intercepte la requête** grâce aux règles réseau.  
+  - **Sélectionne un Pod cible** parmi ceux associés au Service (load balancing).  
+  - **Redirige le trafic** vers l’IP du Pod choisi.  
 
 - Modes de fonctionnement :
   - **iptables** : kube-proxy configure des règles de filtrage/routage dans le noyau Linux.  

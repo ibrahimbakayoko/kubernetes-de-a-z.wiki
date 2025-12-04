@@ -40,3 +40,4 @@ Comprendre comment Kubernetes :
 
 
 À la fin de ce lab, vous saurez **créer, configurer et tester différents types de Services Kubernetes** pour exposer vos applications.
+Sans plus tarder, commençons par l’[Étape 1 – Introduction aux Services](Lab3‐‐‐etape1‐‐‐introduction-aux-services).

@@ -134,7 +134,7 @@ Depuis votre ordinateur :
 ```bash
  http://localhost:8080
 ```
-👉 Vous obtenez la page d’accueil Nginx 🎉
+### Vous obtenez la page d’accueil Nginx 🎉
 
 ## À retenir
 Les fichiers YAML permettent de définir vos ressources de manière déclarative.
@@ -145,4 +145,4 @@ Le Service ClusterIP regroupe ces Pods derrière une IP stable.
 
 Avec port-forward, vous pouvez tester l’application localement sans exposer de port externe.
 
-Passez maintenant à l’Étape 6 – Nettoyage pour supprimer proprement les ressources créées pendant ce TP.
+Passez maintenant à l’[Étape 6 – Nettoyage pour supprimer proprement les ressources](Lab3‐‐‐etape6‐‐‐suppression) créées pendant ce TP.

@@ -76,6 +76,18 @@ Vérifiez :
 ```bash
 kubectl get pods
 kubectl get svc
+---
+bakayokobrahima@MacBook-Pro-de-BAKAYOKO lab3-service % kubectl get pods
+kubectl get svc
+NAME                                READY   STATUS              RESTARTS   AGE
+nginx-deployment-68489c4b5d-2npl8   0/1     ContainerCreating   0          13s
+nginx-deployment-68489c4b5d-lk59z   0/1     ContainerCreating   0          13s
+nginx-deployment-68489c4b5d-lwb8f   0/1     ContainerCreating   0          14s
+
+NAME              TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)        AGE
+nginx-service     ClusterIP   10.43.69.118    <none>        80/TCP         16s
+
+
 ```
 👉 Vous devriez voir vos Pods et le Service avec une ClusterIP stable.
 

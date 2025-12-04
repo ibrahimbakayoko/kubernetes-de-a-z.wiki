@@ -60,4 +60,4 @@ kubectl get svc webapp-lb
 - **NodePort** : exposition sur un port du nœud.
 - **LoadBalancer** : exposition via un load balancer externe.
 
-👉 Maintenant que nous avons vu les différents types de Services, passons à l’[Étape 3 – Création d’un Service](Lab3-rôle-de-kube-proxy) pour apprendre à écrire un manifest YAML et associer un Service à des Pods via les labels.
+👉 Maintenant que nous avons vu les différents types de Services, passons à l’[Étape 3 – Création d’un Service](Lab3‐création-dun-service) pour apprendre à écrire un manifest YAML et associer un Service à des Pods via les labels.

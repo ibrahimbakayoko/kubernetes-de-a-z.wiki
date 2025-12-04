@@ -145,4 +145,4 @@ Le Service ClusterIP regroupe ces Pods derrière une IP stable.
 
 Avec port-forward, vous pouvez tester l’application localement sans exposer de port externe.
 
-➡️ Passez maintenant à l’Étape 6 – Nettoyage pour supprimer proprement les ressources créées pendant ce TP.
+Passez maintenant à l’Étape 6 – Nettoyage pour supprimer proprement les ressources créées pendant ce TP.

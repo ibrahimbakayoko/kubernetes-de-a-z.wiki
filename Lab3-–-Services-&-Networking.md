@@ -1,5 +1,3 @@
-# 🧪 Lab3 – Services & Networking
-
 Dans ce troisième lab, nous allons explorer comment **exposer une application dans Kubernetes** et comprendre les mécanismes réseau qui permettent aux Pods de communiquer entre eux et avec l’extérieur.
 
 ---

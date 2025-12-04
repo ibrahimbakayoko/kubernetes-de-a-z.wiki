@@ -65,4 +65,4 @@ Il utilise iptables ou IPVS pour gérer le trafic.
 
 Il assure la répartition de charge et la résilience des communications dans le cluster.
 
-➡️ Maintenant que nous avons compris le rôle de kube-proxy, passons à l’Étape 5 – Exposition d’une application pour voir comment rendre une application accessible à l’extérieur du cluster.
+➡️ Maintenant que nous avons compris le rôle de kube-proxy, passons à l’[Étape 5 – Exposition d’une application](Lab3‐‐‐etape5‐‐‐exposition‐dune‐application) pour voir comment rendre une application accessible à l’extérieur du cluster.

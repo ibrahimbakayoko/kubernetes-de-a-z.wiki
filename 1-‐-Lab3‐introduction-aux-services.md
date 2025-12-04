@@ -1,4 +1,4 @@
-# 🔹 Introduction aux Services
+##  Introduction aux Services
 
 Dans Kubernetes, les **Pods** sont des unités éphémères :  
 - Chaque Pod reçoit une **adresse IP unique** lors de sa création.  

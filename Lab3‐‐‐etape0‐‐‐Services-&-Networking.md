@@ -33,7 +33,7 @@ Comprendre comment Kubernetes :
    - Exemple pratique avec Nginx
    - Test de l’accès interne et externe
 
-6. [Nettoyage](#nettoyage)
+6. [Nettoyage](Lab3‐‐‐etape6‐‐‐suppression)
    - Suppression des Services et Pods créés
 
 ---

@@ -106,3 +106,5 @@ Les Pods sont temporaires → leurs IP ne sont pas stables.
 Les Services offrent une couche de stabilité et de scalabilité.
 
 Ils sont indispensables pour toute application qui doit être accessible de manière fiable.
+
+👉 Maintenant que nous avons compris l’importance des Services et leur rôle, passons à la section suivante : [Types de Services](types-de-services) pour découvrir les différentes manières d’exposer vos applications dans Kubernetes.

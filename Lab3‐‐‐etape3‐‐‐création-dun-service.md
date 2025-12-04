@@ -87,4 +87,4 @@ Les labels sont essentiels : ils permettent au Service de cibler les Pods.
 
 Sans correspondance entre selector et labels, le Service ne saura pas vers quels Pods rediriger le trafic.
 
-➡️ Maintenant que nous savons créer un Service et l’associer aux Pods, passons à l’[Étape 4 – Rôle de kube-proxy](Lab3‐rôle‐de‐kube‐proxy) pour comprendre comment Kubernetes gère le routage et la distribution du trafic.
+➡️ Maintenant que nous savons créer un Service et l’associer aux Pods, passons à l’[Étape 4 – Rôle de kube-proxy](Lab3‐‐‐etape4‐‐‐rôle‐de‐kube‐proxy) pour comprendre comment Kubernetes gère le routage et la distribution du trafic.

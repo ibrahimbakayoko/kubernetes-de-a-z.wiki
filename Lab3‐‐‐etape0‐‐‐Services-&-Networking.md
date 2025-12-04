@@ -4,25 +4,25 @@ Dans ce troisième lab, nous allons explorer comment **exposer une application d
 
 ## 📑 Sommaire du Lab3
 
-1. [Introduction aux Services](introduction-aux-services)
+1. [Introduction aux Services](Lab3‐‐‐etape1‐‐‐introduction-aux-services)
    - Pourquoi les Services sont nécessaires
    - Différence entre IP de Pod et IP stable
 
-2. [Types de Services](#types-de-services)
+2. [Types de Services](Lab3‐‐‐etape2‐‐‐types-de-services)
    - `ClusterIP` : communication interne au cluster
    - `NodePort` : exposition sur un port du nœud
    - `LoadBalancer` : intégration avec un load balancer externe
    - (optionnel) `ExternalName`
 
-3. [Création d’un Service](#création-dun-service)
+3. [Création d’un Service](Lab3‐‐‐etape3‐‐‐création-dun-service)
    - Manifest YAML pour un Service
    - Association avec les Pods via les labels
 
-4. [Rôle de kube-proxy](#rôle-de-kube-proxy)
+4. [Rôle de kube-proxy](Lab3‐‐‐etape4‐‐‐rôle‐de‐kube‐proxy)
    - Fonctionnement
    - Gestion du routage et du trafic
 
-5. [Exposition d’une application](#exposition-dune-application)
+5. [Exposition d’une application](Lab3‐‐‐etape5‐‐‐exposition‐dune‐application)
    - Exemple pratique avec Nginx
    - Test de l’accès interne et externe
 

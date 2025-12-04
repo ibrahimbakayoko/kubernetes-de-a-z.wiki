@@ -1,5 +1,12 @@
 Dans ce troisième lab, nous allons explorer comment **exposer une application dans Kubernetes** et comprendre les mécanismes réseau qui permettent aux Pods de communiquer entre eux et avec l’extérieur.
 
+## 🎯 Objectif du Lab3
+
+Comprendre comment Kubernetes :
+- Donne une **IP stable** à vos applications
+- Permet la **communication entre Pods**
+- Expose vos applications vers l’extérieur de manière sécurisée et scalable
+
 ---
 
 ## 📑 Sommaire du Lab3
@@ -31,13 +38,5 @@ Dans ce troisième lab, nous allons explorer comment **exposer une application d
 
 ---
 
-## 🎯 Objectif du Lab3
-
-Comprendre comment Kubernetes :
-- Donne une **IP stable** à vos applications
-- Permet la **communication entre Pods**
-- Expose vos applications vers l’extérieur de manière sécurisée et scalable
-
----
 
 👉 À la fin de ce lab, vous saurez **créer, configurer et tester différents types de Services Kubernetes** pour exposer vos applications.

@@ -68,8 +68,8 @@ kubectl apply -f webapp-service.yaml
 Vérifiez :
 
 bash
-kubectl get pods
-kubectl get svc
+kubectl get pods  
+kubectl get svc  
 👉 Vous verrez vos Pods et le Service avec une ClusterIP stable.
 
 ## À retenir

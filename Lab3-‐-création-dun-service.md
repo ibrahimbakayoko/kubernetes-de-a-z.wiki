@@ -77,6 +77,7 @@ webapp-7ddc6c864c-vh9xg   1/1     Running   0          3m48s
 kubectl get svc  
 NAME              TYPE        CLUSTER-IP      EXTERNAL-IP   PORT(S)        AGE
 webapp-service    ClusterIP   10.43.151.188   <none>        80/TCP         115s
+```
 👉 Vous verrez vos Pods et le Service avec une ClusterIP stable.
 
 ## À retenir
